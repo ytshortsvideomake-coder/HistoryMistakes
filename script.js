@@ -5,6 +5,9 @@ const translations = {
 };
 let lang='en';
 try { const stored=localStorage.getItem('hm-language'); lang=stored==='ru'||stored==='en'?stored:(navigator.language.toLowerCase().startsWith('ru')?'ru':'en'); } catch {lang=navigator.language.toLowerCase().startsWith('ru')?'ru':'en';}
+const urlLang = new URLSearchParams(window.location.search).get('lang');
+if (urlLang === 'ru' || urlLang === 'en') lang = urlLang;
+
 const hero=document.getElementById('hero-image');
 function setLanguage(next){
  lang=next==='ru'?'ru':'en';const t=translations[lang];
