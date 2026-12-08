@@ -1,2 +1,27 @@
-# HistoryMistakes
-Official website of History Mistakes — animated stories about mistakes that shaped history.
+# History Mistakes — официальный мини-сайт
+
+Статический двуязычный сайт для GitHub Pages. HTML/CSS/JS без внешних библиотек, трекеров, серверной части или платных сервисов.
+
+## Публикация
+
+1. Войдите в GitHub под аккаунтом `ytshortsvideomake` (имя владельца, не просто email). Создайте публичный репозиторий `HistoryMistakes` или откройте существующий.
+2. Распакуйте ZIP. Загрузите **содержимое архива**, а не сам ZIP и не папку, в корень репозитория: Code → Add file → Upload files → Commit changes. Если README уже есть, замените его при необходимости.
+3. Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: main → /(root) → Save.
+4. После успешного развёртывания откройте https://ytshortsvideomake.github.io/HistoryMistakes/ . Проверьте Settings → Pages и Actions, если адрес пока не работает. Включите Enforce HTTPS, если настройка доступна.
+5. Проверьте оба языка, обе ссылки YouTube и кнопку копирования почты. Добавьте URL сайта в профили YouTube после проверки публикации.
+
+## Файлы
+
+- `index.html` — структура, контакты, ссылки и метаданные.
+- `style.css` — адаптивное оформление.
+- `script.js` — переводы, выбор языка браузера (RU, если основной язык русский, иначе EN), сохранение выбора на устройстве и копирование почты.
+- `logo.webp`, `banner-en.webp`, `banner-ru.webp`, `favicon.png` — оптимизированные изображения утверждённого бренда; для сайта используются полноформатные баннеры, не YouTube-safe версии с полями.
+- `.nojekyll` — отключает обработку Jekyll.
+
+## Контакты и ссылки
+
+- EN: https://www.youtube.com/@HistoryMistakesEN
+- RU: https://www.youtube.com/@historymistakesru
+- Коммерческая почта: ytshortsvideomake@gmail.com
+
+TikTok и Instagram намеренно не добавлены до получения действующих ссылок. Публичный репозиторий должен содержать только файлы сайта, а не исходники производства, ключи или приватные документы. Публикация и доступность целевого адреса зависят от настроек владельца GitHub.
